@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CryptoHub Malta | juliato</title>
+    <title>CryptoHub Malta | Julian</title>
     <meta name="description" content="CryptoHub Malta - A comprehensive crypto community website designed in Figma and built with Next.js, React, and TypeScript.">
     <meta name="robots" content="index, follow">
-    <meta name="author" content="juliato">
-    <meta name="theme-color" content="#0a0a0f">
-    <meta name="color-scheme" content="dark">
+    <meta name="author" content="Julian">
+    <meta name="theme-color" content="#f6f5f1">
+    <meta name="color-scheme" content="light">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://juliato.dev/projects/cryptohub">
-    <meta property="og:title" content="CryptoHub Malta | juliato">
+    <meta property="og:title" content="CryptoHub Malta | Julian">
     <meta property="og:description" content="CryptoHub Malta - A comprehensive crypto community website designed in Figma and built with Next.js, React, and TypeScript.">
     <meta property="og:image" content="https://juliato.dev/Screenshot1.webp">
     <meta property="og:image:width" content="1728">
@@ -25,7 +25,7 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://juliato.dev/projects/cryptohub">
-    <meta name="twitter:title" content="CryptoHub Malta | juliato">
+    <meta name="twitter:title" content="CryptoHub Malta | Julian">
     <meta name="twitter:description" content="CryptoHub Malta - A comprehensive crypto community website designed in Figma and built with Next.js, React, and TypeScript.">
     <meta name="twitter:image" content="https://juliato.dev/Screenshot1.webp">
     <meta name="twitter:image:alt" content="CryptoHub Malta website screenshot">
@@ -46,7 +46,7 @@
         "image": "https://juliato.dev/Screenshot1.webp",
         "author": {
             "@type": "Person",
-            "name": "juliato",
+            "name": "Julian",
             "url": "https://juliato.dev/"
         },
         "keywords": ["Next.js", "React", "TypeScript", "Figma", "crypto", "community website"],
@@ -69,13 +69,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-dark: #0a0a0f;
-            --bg-card: #12121a;
-            --text-primary: #ffffff;
-            --text-secondary: #a1a1aa;
-            --text-muted: #52525b;
-            --accent-gold: #ffffff;
-            --gradient-main: linear-gradient(135deg, #ffffff 0%, #d0d0d0 100%);
+            --bg-dark: #f6f5f1;
+            --bg-card: #ffffff;
+            --text-primary: #1c1c1c;
+            --text-secondary: #5c5c5c;
+            --text-muted: #8a8a8a;
+            --accent-gold: #1c1c1c;
+            --on-accent: #f6f5f1;
+            --gradient-main: linear-gradient(135deg, #1c1c1c 0%, #4a4a4a 100%);
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -98,16 +99,16 @@
             color: var(--text-secondary);
             text-decoration: none;
             padding: 0.5rem 0.9rem;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(0, 0, 0, 0.08);
             border-radius: 8px;
-            background: rgba(255, 255, 255, 0.02);
+            background: rgba(0, 0, 0, 0.02);
             margin-bottom: 2.5rem;
             transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
         }
         .back-link:hover {
             color: var(--text-primary);
-            background: rgba(255, 255, 255, 0.05);
-            border-color: rgba(255, 255, 255, 0.15);
+            background: rgba(0, 0, 0, 0.05);
+            border-color: rgba(0, 0, 0, 0.15);
         }
 
         .project-image {
@@ -124,16 +125,16 @@
         .tech-stack { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
         .tech-pill {
             padding: 0.4rem 0.8rem;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0, 0, 0, 0.1);
             border-radius: 20px;
             font-size: 0.85rem;
             color: var(--text-secondary);
         }
         .tech-pill.highlight {
-            background: rgba(255, 255, 255, 0.05);
-            border-color: rgba(255, 255, 255, 0.12);
-            color: #ffffff;
+            background: rgba(0, 0, 0, 0.05);
+            border-color: rgba(0, 0, 0, 0.12);
+            color: #1c1c1c;
         }
 
         .project-description {
@@ -159,26 +160,26 @@
         }
         .btn-primary {
             background: var(--gradient-main);
-            color: var(--bg-dark);
+            color: var(--on-accent);
             border: none;
         }
         .btn-primary:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.12);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
         }
         .btn-secondary {
             background: transparent;
             color: var(--text-primary);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(0, 0, 0, 0.2);
         }
-        .btn-secondary:hover { background: rgba(255, 255, 255, 0.1); }
+        .btn-secondary:hover { background: rgba(0, 0, 0, 0.1); }
 
         .project-nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
             padding-top: 2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
         }
 
         .nav-link {
@@ -191,12 +192,12 @@
             border-radius: 12px;
             transition: all 0.2s ease;
             background: var(--bg-card);
-            border: 1px solid rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(0, 0, 0, 0.05);
         }
         .nav-link:hover {
             color: var(--text-primary);
-            background: rgba(255, 255, 255, 0.05);
-            border-color: rgba(255, 255, 255, 0.1);
+            background: rgba(0, 0, 0, 0.05);
+            border-color: rgba(0, 0, 0, 0.1);
         }
         .nav-link.prev { padding-left: 1rem; }
         .nav-link.next { padding-right: 1rem; }
@@ -258,26 +259,8 @@
             <a href="/projects" class="btn btn-secondary">Back to Projects</a>
         </div>
 
-        <nav class="project-nav">
-            <a href="vertai" class="nav-link prev">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M19 12H5M12 19l-7-7 7-7"/>
-                </svg>
-                <div class="nav-text">
-                    <span class="nav-label">Previous</span>
-                    <span class="nav-title">VertAI</span>
-                </div>
-            </a>
-            <a href="sipandgrow" class="nav-link next">
-                <div class="nav-text">
-                    <span class="nav-label">Next</span>
-                    <span class="nav-title">Sip & Grow Website</span>
-                </div>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M5 12h14M12 5l7 7-7 7"/>
-                </svg>
-            </a>
-        </nav>
+        <!-- Prev/next project nav removed: CryptoHub Malta is the only project,
+             so both links pointed at a page that no longer exists. -->
     </div>
 
     <script>

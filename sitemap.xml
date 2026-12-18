@@ -13,49 +13,19 @@
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://juliato.dev/about</loc>
-        <lastmod>2026-04-05</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
         <loc>https://juliato.dev/contact</loc>
         <lastmod>2026-04-05</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://juliato.dev/projects/vertai</loc>
-        <lastmod>2026-04-05</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
         <loc>https://juliato.dev/projects/familytree</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://juliato.dev/projects/cryptohub</loc>
-        <lastmod>2026-02-22</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://juliato.dev/projects/sipandgrow</loc>
-        <lastmod>2026-02-22</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://juliato.dev/projects/2dgame</loc>
-        <lastmod>2026-02-22</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://juliato.dev/projects/3dgame</loc>
         <lastmod>2026-02-22</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
