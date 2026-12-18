@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stamboom | Julian</title>
+    <meta name="description" content="Stamboom holds a 13,307 person family archive as a living research system: pedigree, sources, citations, and a history of every change.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Julian">
+    <meta name="theme-color" content="#f6f5f1">
+    <meta name="color-scheme" content="light">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://juliato.dev/projects/familytree">
+    <meta property="og:title" content="Stamboom | Julian">
+    <meta property="og:description" content="Stamboom holds a 13,307 person family archive as a living research system: pedigree, sources, citations, and a history of every change.">
+    <meta property="og:image" content="https://juliato.dev/og-image.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Stamboom">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="juliato.dev">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://juliato.dev/projects/familytree">
+    <meta name="twitter:title" content="Stamboom | Julian">
+    <meta name="twitter:description" content="Stamboom holds a 13,307 person family archive as a living research system: pedigree, sources, citations, and a history of every change.">
+    <meta name="twitter:image" content="https://juliato.dev/og-image.webp">
+    <meta name="twitter:image:alt" content="Stamboom">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="llms-txt" href="/llms.txt">
+    <link rel="canonical" href="https://juliato.dev/projects/familytree">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "Stamboom",
+        "description": "A private research system for a 13,307 person family archive: interactive pedigree, sourced facts, citations, and a history of what changed and why.",
+        "url": "https://app.stamboom.xyz",
+        "author": {
+            "@type": "Person",
+            "name": "Julian",
+            "url": "https://juliato.dev/"
+        },
+        "keywords": ["genealogy", "family history", "archival research", "citations", "pedigree"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://juliato.dev/"},
+            {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://juliato.dev/projects"},
+            {"@type": "ListItem", "position": 3, "name": "Stamboom", "item": "https://juliato.dev/projects/familytree"}
+        ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" as="script">
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <link rel="stylesheet" href="/styles.css">
+    <style>
+        .study {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 0 1.5rem 6rem;
+        }
+
+        .study-kicker {
+            font-family: 'Fira Code', monospace;
+            font-size: 0.75rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 1.25rem;
+        }
+
+        .study h1 {
+            font-size: clamp(3rem, 8vw, 5.5rem);
+            font-weight: 700;
+            letter-spacing: -0.04em;
+            line-height: 0.95;
+            margin-bottom: 1.5rem;
+        }
+
+        .study-lede {
+            font-size: 1.25rem;
+            line-height: 1.65;
+            color: var(--text-secondary);
+            max-width: 38rem;
+            margin-bottom: 3rem;
+        }
+
+        .study-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            padding: 1.75rem 0;
+            border-top: 1px solid rgba(0, 0, 0, 0.08);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+            margin-bottom: 3.5rem;
+        }
+
+        .study-stat .num {
+            font-family: 'Fira Code', monospace;
+            font-size: 1.35rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            margin-bottom: 0.35rem;
+        }
+
+        .study-stat .lbl {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .study-diagram {
+            background: #fff;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            border-radius: 20px;
+            padding: 2.5rem 1.5rem 2rem;
+            margin-bottom: 3.5rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.04);
+        }
+
+        .study-diagram svg {
+            display: block;
+            width: 100%;
+            max-width: 560px;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        .study-caption {
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 1.25rem;
+            font-family: 'Fira Code', monospace;
+        }
+
+        .study-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .study-grid h2 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 0.85rem;
+            letter-spacing: -0.02em;
+        }
+
+        .study-grid p {
+            font-size: 0.98rem;
+            line-height: 1.7;
+            color: var(--text-secondary);
+        }
+
+        .study-note {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: var(--text-secondary);
+            max-width: 40rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .study-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 800px) {
+            .study-stats,
+            .study-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .study-stats,
+            .study-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="gradient-bg"></div>
+    <div class="grid-pattern"></div>
+
+    <section class="hero" id="hero" style="min-height: auto; padding-bottom: 1rem;">
+        <div class="page-header">
+            <a href="/projects" class="back-home">← back to projects</a>
+        </div>
+    </section>
+
+    <article class="study">
+        <p class="study-kicker">Family research</p>
+        <h1>Stamboom</h1>
+        <p class="study-lede">
+            Most family archives die in the format they were typed into. This one was 13,307 people in a Haza-Data backup. Stamboom is the system that holds it: a pedigree you can read, and a research layer that treats every fact as something that must be sourced.
+        </p>
+
+        <div class="study-stats">
+            <div class="study-stat">
+                <div class="num">13,307</div>
+                <div class="lbl">people in the archive</div>
+            </div>
+            <div class="study-stat">
+                <div class="num">22,027</div>
+                <div class="lbl">recorded relations</div>
+            </div>
+            <div class="study-stat">
+                <div class="num">NL / EN / PL</div>
+                <div class="lbl">languages in use</div>
+            </div>
+            <div class="study-stat">
+                <div class="num">Invite only</div>
+                <div class="lbl">no public family graph</div>
+            </div>
+        </div>
+
+        <div class="study-diagram" aria-hidden="true">
+            <svg viewBox="0 0 560 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="40" y="24" width="140" height="52" rx="8" stroke="#1c1c1c" stroke-width="1.25"/>
+                <rect x="380" y="24" width="140" height="52" rx="8" stroke="#1c1c1c" stroke-width="1.25"/>
+                <rect x="210" y="132" width="140" height="52" rx="8" stroke="#1c1c1c" stroke-width="1.25"/>
+                <rect x="210" y="204" width="140" height="36" rx="8" stroke="#1c1c1c" stroke-width="1.25" stroke-dasharray="3 3" opacity="0.45"/>
+                <path d="M110 76 V100 H450 V76" stroke="#1c1c1c" stroke-width="1.25"/>
+                <path d="M280 100 V132" stroke="#1c1c1c" stroke-width="1.25"/>
+                <path d="M280 184 V204" stroke="#1c1c1c" stroke-width="1.25" opacity="0.45"/>
+                <text x="110" y="55" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="13" fill="#1c1c1c">Ancestor</text>
+                <text x="450" y="55" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="13" fill="#1c1c1c">Ancestor</text>
+                <text x="280" y="163" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="13" fill="#1c1c1c">Person in focus</text>
+                <text x="280" y="226" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="12" fill="#8a8a8a">Descendant</text>
+            </svg>
+            <p class="study-caption">A pedigree is a claim about descent. Stamboom keeps the claim next to its source.</p>
+        </div>
+
+        <div class="study-grid">
+            <section>
+                <h2>The archive</h2>
+                <p>The source file was a proprietary .hzb export. Without the original software it was a closed box. Stamboom reads that container, keeps the dates and relations intact, and places the family in Postgres under row-level security. The client can vanish. The archive does not.</p>
+            </section>
+            <section>
+                <h2>Evidence</h2>
+                <p>A date without a citation is a rumor. Record hints, original scans, and History notes sit on the person, not in a side chat. A change is unfinished until History can say what moved and why. Uncertainty is written down, not smoothed away.</p>
+            </section>
+            <section>
+                <h2>Care</h2>
+                <p>Access is by invitation. Medical notes sit behind a second factor and encryption. Branches can be shared without handing over the whole tree. Members see a family, not a spreadsheet of 13,000 rows.</p>
+            </section>
+        </div>
+
+        <p class="study-note">
+            The pedigree is windowed around the person in focus, so a graph of this size stays readable. Pan, zoom, and print are treated as research tools, not decoration.
+        </p>
+
+        <div class="study-actions">
+            <a href="https://app.stamboom.xyz" target="_blank" rel="noopener" class="btn-primary">
+                app.stamboom.xyz
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+            <a href="/projects" class="btn-secondary">Projects</a>
+        </div>
+    </article>
+
+    <footer>
+        <div class="footer-logo">Julian</div>
+        <p class="footer-text">Making visions real</p>
+        <div class="footer-socials">
+            <a href="https://github.com/Jul1ato" target="_blank" class="footer-social">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/juliato/" target="_blank" class="footer-social">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+            </a>
+        </div>
+        <p class="footer-text" style="font-size: 0.85rem;">© 2026 Julian</p>
+    </footer>
+
+    <script src="/scripts.js"></script>
+    <script>
+        localStorage.setItem('lastProject', '/projects/familytree');
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

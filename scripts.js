@@ -430,24 +430,10 @@
             }
         }
 
-        // Run scramble on hero title immediately (script is at bottom of body, DOM is ready)
         {
             const heroTitle = document.getElementById('heroTitle');
             if (heroTitle) {
-                const text = heroTitle.textContent.trim();
-                heroTitle.textContent = '';
                 heroTitle.style.visibility = 'visible';
-
-                const scrambleEl = document.createElement('span');
-                scrambleEl.className = 'scramble-target';
-                heroTitle.appendChild(scrambleEl);
-
-                const fx = new TextScramble(scrambleEl);
-                // Gradient the word "juliato" if present in the title
-                const gradientStart = text.indexOf('juliato');
-                const gradientRanges = gradientStart >= 0 ? [[gradientStart, gradientStart + 7]] : [];
-
-                fx.setText(text, gradientRanges);
             }
         }
 

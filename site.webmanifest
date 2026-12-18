@@ -1,11 +1,11 @@
 {
-    "name": "juliato | Developer",
-    "short_name": "juliato",
-    "description": "A developer specializing in web development, 3D graphics, and AI.",
+    "name": "Julian",
+    "short_name": "Julian",
+    "description": "Julian brings visions into the world. Brands, products, and the work it takes to make them real.",
     "start_url": "/",
     "display": "standalone",
-    "background_color": "#0a0a0f",
-    "theme_color": "#0a0a0f",
+    "background_color": "#f6f5f1",
+    "theme_color": "#f6f5f1",
     "icons": [
         {
             "src": "/favicon.svg",

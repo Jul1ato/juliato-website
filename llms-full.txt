@@ -1,33 +1,30 @@
 # juliato.dev
 
-> Developer portfolio by juliato. Self-taught developer building web apps and crypto platforms. Taught himself to code at 16 using ChatGPT.
+> Julian brings visions into the world. Brands, products, and the work it takes to make them real.
 
 ## About
 
-juliato is a self-taught developer who learned to code at 16 using ChatGPT. Focus areas: web development and crypto platforms. Makes things because he enjoys making — sites, art, half-finished weird little things. Uses AI to handle the tedious parts so he can stay in the creative work.
-
-Side projects so far include a genealogy web app and a rebrand site for CryptoHub Malta, plus whatever else caught his attention.
+Julian brings visions into the world. Brands and products shaped with direction and taste until they feel inevitable.
 
 ## Key Pages
 
 - [Home](https://juliato.dev/): Landing page with intro, hero, and site directory
-- [Projects](https://juliato.dev/projects): Full list of projects built — crypto platforms and web apps
+- [Projects](https://juliato.dev/projects): Research and products
 - [Blog](https://juliato.dev/blog): Articles on development, innovation, and building things with code
-- [Contact](https://juliato.dev/contact): Contact form for project inquiries and collaboration
-- [About](https://juliato.dev/about): Coming soon
+- [Contact](https://juliato.dev/contact): Collaborations, commissions, and conversations
 - [GitHub](https://github.com/Jul1ato): Source code and open projects
 - [LinkedIn](https://www.linkedin.com/in/juliato/): Professional profile
 
 ## Projects
 
-### CryptoHub Malta (Featured)
-URL: https://juliato.dev/projects/cryptohub
-Live site: https://cryptohubmalta.org
-Tech: Next.js, React, TypeScript, Figma
+### Stamboom (Featured)
+URL: https://juliato.dev/projects/familytree
+Live: https://app.stamboom.xyz
+Tech: Next.js, Supabase, TypeScript, Postgres RLS
 
-Overview: A comprehensive crypto community website built for CryptoHub Malta. Designed from scratch in Figma, featuring a modern dark theme with clean UI elements. Built with Next.js and React for optimal performance and SEO. The site includes community information, event listings, and resources for crypto enthusiasts in Malta.
+Overview: Most family archives die in the format they were typed into. This one was 13,307 people in a Haza-Data backup. Stamboom holds it as a living research system: a pedigree you can read, and a research layer that treats every fact as something that must be sourced.
 
-Key Features: Custom Figma design with modern dark theme, server-side rendering with Next.js for SEO, responsive layout for all devices, community resources and event listings, and TypeScript for type-safe development.
+Key Features: Pan and zoom across a large family, archive search and sourced facts, photos and person pages, invite-only access, protected medical notes, GEDCOM export, and a lossless parser for the original .hzb format.
 
 ## Blog Posts
 
@@ -166,15 +163,13 @@ Innovation isn't about being the smartest person in the room. It's about being t
 
 ## Skills
 
-**Frontend**: HTML, CSS, JavaScript, TypeScript, React, Next.js, Three.js
+**Frontend**: HTML, CSS, JavaScript, TypeScript, React, Next.js
 **Backend**: Node.js, Python
-**3D & Graphics**: Three.js, WebGL, HTML Canvas API
-**AI & Automation**: Machine Learning, AI Agents, Automation Tools, AI-assisted coding workflows
-**Design**: Figma, modern dark UI, component-based design systems
+**Design**: Figma, component-based design systems
 
 ## Contact
 
-Open to project collaboration, freelance work, and interesting conversations.
+Open to collaborations, commissions, and conversations.
 
 - Website: https://juliato.dev
 - Contact form: https://juliato.dev/contact
